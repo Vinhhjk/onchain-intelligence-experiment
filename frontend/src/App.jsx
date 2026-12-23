@@ -634,7 +634,7 @@ export default function App() {
                       rel="noreferrer"
                       className="mt-2.5 inline-flex items-center gap-1 text-xs font-medium text-monad-purpleLight hover:underline"
                     >
-                      View on MonadScan <ExternalLink className="h-3.5 w-3.5" />
+                      View on MonadVision <ExternalLink className="h-3.5 w-3.5" />
                     </a>
                   )}
                 </div>

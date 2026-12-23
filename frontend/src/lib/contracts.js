@@ -38,8 +38,8 @@ export function getContractsForChain(chainId = TARGET_CHAIN_ID) {
 }
 
 export function getExplorerTxUrl(chainId, txHash) {
-  if (chainId === 10143) return `https://testnet.monadscan.com/tx/${txHash}`;
-  if (chainId === 143) return `https://monadscan.com/tx/${txHash}`;
+  if (chainId === 10143) return `https://testnet.monadvision.com/tx/${txHash}`;
+  if (chainId === 143) return `https://monadvision.com/tx/${txHash}`;
   return null;
 }
 
