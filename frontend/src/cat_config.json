@@ -1,0 +1,52 @@
+{
+  "networks": {
+    "hardhat": {
+      "network": "hardhat",
+      "chainId": 31337,
+      "nativeMon": "0x0000000000000000000000000000000000000000",
+      "usdc": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "updatedAt": "2026-12-23T04:03:44.617Z",
+      "factory": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+      "pair": "0xc80c75d294dBf51D047446F77dBaFf153C814F7a",
+      "seedMon": "50",
+      "seedUsdc": "10000",
+      "weightsDeployer": "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707",
+      "weightsPtr": "0x61c36a8d610163660E21a8b7359e1Cac0C9133e1",
+      "classifier": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+      "weightsBytes": 15316,
+      "threshold": 0,
+      "submissionFeeMon": "0.01"
+    },
+    "monadTestnet": {
+      "network": "monadTestnet",
+      "chainId": 10143,
+      "nativeMon": "0x0000000000000000000000000000000000000000",
+      "usdc": "0x1860e8C65C38Adc2D925F757A20B831A465f8547",
+      "updatedAt": "2026-12-23T04:05:18.366Z",
+      "factory": "0x12E7D526576984d9f4d5BBf3c0FA9dBbC82062Cb",
+      "pair": "0x9414461155E75F088cCA87760B4333dDec5de5f5",
+      "seedMon": "50",
+      "seedUsdc": "10000",
+      "weightsDeployer": "0x67900d5d1Ea74e66C6587c606f2069416eCB8a9D",
+      "weightsPtr": "0x7Ed8c1E8f22D7d20Eee54602878626aC03D6b6D9",
+      "classifier": "0x21AA0112Da71e706cF49765a2bB3C37CB75b35a0",
+      "weightsBytes": 15316,
+      "threshold": 0,
+      "submissionFeeMon": "0.01"
+    }
+  },
+  "activeNetwork": "monadTestnet",
+  "chainId": 10143,
+  "nativeMon": "0x0000000000000000000000000000000000000000",
+  "usdc": "0x1860e8C65C38Adc2D925F757A20B831A465f8547",
+  "updatedAt": "2026-12-23T04:05:18.366Z",
+  "factory": "0x12E7D526576984d9f4d5BBf3c0FA9dBbC82062Cb",
+  "pair": "0x9414461155E75F088cCA87760B4333dDec5de5f5",
+  "seedMon": "50",
+  "seedUsdc": "10000",
+  "weightsDeployer": "0x67900d5d1Ea74e66C6587c606f2069416eCB8a9D",
+  "weightsPtr": "0x7Ed8c1E8f22D7d20Eee54602878626aC03D6b6D9",
+  "classifier": "0x21AA0112Da71e706cF49765a2bB3C37CB75b35a0",
+  "threshold": 0,
+  "submissionFeeMon": "0.01"
+}

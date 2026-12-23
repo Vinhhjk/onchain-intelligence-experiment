@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #090812;
+  background-image:
+    radial-gradient(at 15% 10%, rgba(131, 110, 249, 0.16) 0px, transparent 45%),
+    radial-gradient(at 85% 90%, rgba(16, 185, 129, 0.10) 0px, transparent 45%);
+  min-height: 100vh;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}

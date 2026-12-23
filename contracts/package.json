@@ -1,0 +1,20 @@
+{
+  "name": "monad-cat-classifier-contracts",
+  "version": "1.0.0",
+  "description": "On-chain quantized MobileNet-style Cat CNN (MCNN v3) + Uniswap V2 Swap/Burn for Monad Layer 1",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.js",
+    "deploy:tokens:testnet": "hardhat run scripts/01_deploy_tokens.js --network monadTestnet",
+    "deploy:dex:testnet": "hardhat run scripts/02_deploy_dex.js --network monadTestnet",
+    "deploy:model:testnet": "hardhat run scripts/03_deploy_model.js --network monadTestnet",
+    "deploy:all:testnet": "hardhat run scripts/deploy.js --network monadTestnet",
+    "deploy:all:mainnet": "hardhat run scripts/deploy.js --network monadMainnet"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.18"
+  }
+}
