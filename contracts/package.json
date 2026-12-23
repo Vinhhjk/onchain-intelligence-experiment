@@ -10,7 +10,8 @@
     "deploy:dex:testnet": "hardhat run scripts/02_deploy_dex.js --network monadTestnet",
     "deploy:model:testnet": "hardhat run scripts/03_deploy_model.js --network monadTestnet",
     "deploy:all:testnet": "hardhat run scripts/deploy.js --network monadTestnet",
-    "deploy:all:mainnet": "hardhat run scripts/deploy.js --network monadMainnet"
+    "deploy:all:mainnet": "hardhat run scripts/deploy.js --network monadMainnet",
+    "verify:testnet": "hardhat run scripts/verify_all.js --network monadTestnet"
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^5.0.0",
